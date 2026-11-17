@@ -1,0 +1,90 @@
+# Typed figures this repo prints with no canon key (owner, 2026-11-15; plan U19, U22).
+# One row per figure per location. The platform's fleet check holds the row count to a ceiling that only
+# falls: give a figure a key (or stop printing it) and delete its row. listed=yes: the read map names it, and
+# U19 owes its key; listed=no: U22 works it down. Generated from the 2026-11-15 manifest pass.
+file_line	printed	exact_value	meaning	source	kind	listed
+README.md:1	$1.4M–$2.3M	1.4	thesis range, annual ($M; high 2.3)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
+README.md:35	$1.4M–$2.3M	1.4	thesis range, annual ($M; high 2.3)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
+README.md:37	$350K–$500K/yr	350000	deductions unrecovered, annual cost (high 500000)	practitioner benchmark	assumption	no
+README.md:39	$296K/yr	295900	fulfillment shortfall cost, annual	restates short-ship-cost total cost annual (CINDERHAVEN_CANONICAL.md:412, $295,900; research/cinderhaven-findings.md:34 cites short-ship-cost web/public/data/validation.json)	restatement	no
+exec-summary.qmd:23	$1.4 million	1.4	thesis range low, annual ($M)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
+exec-summary.qmd:23	$2.3 million	2.3	thesis range high, annual ($M)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
+exec-summary.qmd:3	$1.4M–$2.3M	1.4	thesis range, annual ($M; high 2.3)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
+exec-summary.qmd:33	50 SKUs	50	SKU count	canon universe.skus_total	restatement	no
+exec-summary.qmd:33	ten channels	10	channel count	canon universe	restatement	no
+exec-summary.qmd:43	15 cents	14.69	deduction dollars recovered per dollar deducted	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
+exec-summary.qmd:44	Eighty-five cents	85.31	deduction dollars not recovered per dollar deducted	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
+exec-summary.qmd:53	$200	200	Walmart SQEP admin fee per defect	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+exec-summary.qmd:53	$1 per case	1	Walmart SQEP per-case charge	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+exec-summary.qmd:53	$25	25	Walmart SQEP late ASN fee per PO	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+exec-summary.qmd:54	3%-of-COGS	3	Walmart OTIF fine rate	Walmart policy benchmark	assumption	no
+exec-summary.qmd:73	~13 cents	12.8	share of each invoiced dollar lost to deductions, chargebacks, trade	restates contract-to-cash (research/cinderhaven-findings.md:58)	restatement	no
+exec-summary.qmd:8	$25 million		company size, annual revenue	prose only	prose-only	yes
+exec-summary.qmd:87	8–12 weeks	8	EDI remediation gap, weeks (high 12)	restates retail-readiness-scorecard	restatement	no
+manifesto.qmd:100	$296K	295900	fulfillment shortfall cost, annual (4 dimensions)	restates short-ship-cost total cost annual (CINDERHAVEN_CANONICAL.md:412, $295,900; research/cinderhaven-findings.md:34 cites short-ship-cost web/public/data/validation.json)	restatement	no
+manifesto.qmd:125	$80K–$100K	80000	product data cost range, annual (high 100000)	practitioner benchmark	assumption	no
+manifesto.qmd:133	$93,000	93000	product-data chargeback cost, annual (281 of 2,873 retailer chargebacks)	restates product-data-health-audit (research/cinderhaven-findings.md:18; CINDERHAVEN_CANONICAL.md:399)	restatement	yes
+manifesto.qmd:134	24%	24	share of SKUs with GTIN failures (~24% corrupted check digits)	"restates product-data-health-audit / platform seed (CINDERHAVEN_CANONICAL.md:698 ""~24% corrupted"")"	restatement	no
+manifesto.qmd:158	$350K–$500K	350000	deductions unrecovered annual cost low (high 500000)	practitioner benchmark	assumption	no
+manifesto.qmd:167	~15%	14.69	deduction dollars recovered per all deduction dollars	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
+manifesto.qmd:169	~42%	41.80	win rate per disputed dollar	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	yes
+manifesto.qmd:169	~35%	35.5	share of deductions ever disputed	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
+manifesto.qmd:170	$877,620	877620.27	silent write-offs, undisputed deduction dollars (10,906 rows)	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	yes
+manifesto.qmd:170	3,357	3357	chargebacks all-time, 36 months	restates platform canon chargebacks (2,873 + 484)	restatement	yes
+manifesto.qmd:170	~65%	64.5	share of deduction rows never disputed	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
+manifesto.qmd:170	2,873	2873	retailer chargebacks all-time	canon chargebacks.retailer_count.all_time	restatement	no
+manifesto.qmd:171	484	484	distributor chargebacks all-time	canon chargebacks.distributor_count.all_time	restatement	no
+manifesto.qmd:198	3% of COGS	3	Walmart OTIF fine rate per non-compliant case	Walmart policy benchmark	assumption	no
+manifesto.qmd:199	99% unit fill	99.23	internal unit fill rate (rhetorical; canon full corpus)	canon fulfillment.fill_rate_internal_pct.full_corpus	restatement	no
+manifesto.qmd:201	$300K a year	295900	fulfillment shortfall cost, annual	restates short-ship-cost total cost annual (CINDERHAVEN_CANONICAL.md:412, $295,900; research/cinderhaven-findings.md:34 cites short-ship-cost web/public/data/validation.json)	restatement	no
+manifesto.qmd:209	$888K	887699	fulfillment shortfall cost, 3-year total 2023-2025	restates short-ship-cost total cost 3yr (CINDERHAVEN_CANONICAL.md:411; research/cinderhaven-findings.md:34)	restatement	yes
+manifesto.qmd:210	~$300K/yr	295900	fulfillment shortfall cost, annual	restates short-ship-cost total cost annual (CINDERHAVEN_CANONICAL.md:412, $295,900; research/cinderhaven-findings.md:34 cites short-ship-cost web/public/data/validation.json)	restatement	no
+manifesto.qmd:23	$1.4 million	1.4	thesis range low, annual cost of ten blind spots ($M)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	fixed-input	yes
+manifesto.qmd:23	$2.3 million	2.3	thesis range high, annual cost of ten blind spots ($M)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	fixed-input	yes
+manifesto.qmd:236	200+ loads	200	loads shipped per year	illustrative assumption	assumption	no
+manifesto.qmd:237	15% ASN error rate	15	ASN error rate	illustrative assumption	assumption	no
+manifesto.qmd:238	30 loads	30	loads with OTIF at risk (200 x 15%)	arithmetic from assumptions	fixed-input	no
+manifesto.qmd:246	$25 per PO	25	Walmart SQEP late/missing ASN fee	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+manifesto.qmd:247	$200	200	Walmart SQEP administrative fee per defect event	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+manifesto.qmd:247	$1 per case	1	Walmart SQEP SSCC-18 per-case charge	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
+manifesto.qmd:249	3% of COGS	3	Walmart OTIF fine rate	Walmart policy benchmark	assumption	no
+manifesto.qmd:27	$25 million		company size, annual revenue	prose only	prose-only	yes
+manifesto.qmd:298	3.01	3.01	margin-point gap, best vs worst retail channel (82.65 - 79.64)	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	no
+manifesto.qmd:299	82.65%	82.65	Whole Foods channel margin (best retail channel)	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	yes
+manifesto.qmd:299	79.64%	79.64	Costco channel margin (worst retail channel)	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	yes
+manifesto.qmd:299	51.0%	51.0	retail channels contribution margin after COGS and trade	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	yes
+manifesto.qmd:300	45.6%	45.6	distribution contribution margin after COGS and trade	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	yes
+manifesto.qmd:300	5.4-point	5.4	retail vs distribution contribution margin gap	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	no
+manifesto.qmd:303	$54,000	54000	retail advantage per $1M deployed vs distribution	restates channel-profitability-analysis / where-the-money-comes-from src/data/channels.json (research/cinderhaven-findings.md:50; CINDERHAVEN_CANONICAL.md:421)	restatement	yes
+manifesto.qmd:329	~13-cent	12.8	structural gap per invoiced dollar (B2B leakage)	restates contract-to-cash (research/cinderhaven-findings.md:58)	restatement	no
+manifesto.qmd:33	$50K–$150K	50000	SKU decisions blind, annual cost range low (high 150000)	practitioner benchmark (manifesto.qmd:68)	assumption	no
+manifesto.qmd:330	$3.3M a year		annual waterfall outflow	restates contract-to-cash (research/cinderhaven-findings.md:58)	restatement	no
+manifesto.qmd:331	$350K–$500K	350000	addressable leakage, annual (high 500000)	practitioner benchmark	assumption	no
+manifesto.qmd:34	$80K–$100K	80000	product data not retail-ready, annual cost range low (high 100000)	practitioner benchmark	assumption	no
+manifesto.qmd:340	87¢	87.22	cents per wholesale retailer dollar reaching cash (36mo: 45,467,554.01 / 52,128,777.36)	restates contract-to-cash (research/cinderhaven-findings.md:58); CINDERHAVEN_CANONICAL.md:1153	restatement	no
+manifesto.qmd:341	12.8%	12.8	B2B leakage share	restates contract-to-cash (research/cinderhaven-findings.md:58)	restatement	no
+manifesto.qmd:341	24–28 days	24	time-to-cash, days (high 28)	restates contract-to-cash (research/cinderhaven-findings.md:58); canon workingcapital.dso_days cy2025 25.44	restatement	no
+manifesto.qmd:35	$350K–$500K	350000	deductions unrecovered, annual cost range low (high 500000)	practitioner benchmark	assumption	no
+manifesto.qmd:36	$296K	295900	fulfillment shortfall cost, annual (4 dimensions)	restates short-ship-cost total cost annual (CINDERHAVEN_CANONICAL.md:412, $295,900; research/cinderhaven-findings.md:34 cites short-ship-cost web/public/data/validation.json)	restatement	no
+manifesto.qmd:37	$25K–$50K	25000	EDI chargebacks, annual cost range low (high 50000)	practitioner benchmark	assumption	no
+manifesto.qmd:38	$50K–$100K	50000	channel profitability invisible, annual cost range low (high 100000)	practitioner benchmark	assumption	no
+manifesto.qmd:388	8-to-12-week	8	EDI remediation gap, weeks (high 12)	restates retail-readiness-scorecard (research/cinderhaven-findings.md:66)	restatement	no
+manifesto.qmd:39	$350K–$500K	350000	revenue going dark between systems, annual cost range low (high 500000)	practitioner benchmark	assumption	no
+manifesto.qmd:40	$200K–$750K	200000	retailer launch unplanned, annual cost range low (high 750000)	practitioner benchmark	assumption	no
+manifesto.qmd:415	$156,352	156352	Walmart launch peak cash hole, Month 1	restates cost-of-saying-yes model/defaults.py:65-86 (research/cinderhaven-findings.md:74; CINDERHAVEN_CANONICAL.md:424)	restatement	yes
+manifesto.qmd:425	-$36,320	-36320	Walmart launch Year 1 net cash	restates cost-of-saying-yes model/defaults.py:65-86 (research/cinderhaven-findings.md:74; CINDERHAVEN_CANONICAL.md:424)	restatement	yes
+manifesto.qmd:426	$156,352	156352	working capital required for Walmart launch	restates cost-of-saying-yes model/defaults.py:65-86 (research/cinderhaven-findings.md:74; CINDERHAVEN_CANONICAL.md:424)	restatement	yes
+manifesto.qmd:426	-$156,352	-156352	Walmart launch peak cash trough, Month 1	restates cost-of-saying-yes model/defaults.py:65-86 (research/cinderhaven-findings.md:74; CINDERHAVEN_CANONICAL.md:424)	restatement	no
+manifesto.qmd:43	$1.4M–$2.3M	1.4	thesis range total across ten decisions, annual ($M; high 2.3)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	fixed-input	yes
+manifesto.qmd:45	~$150K	150000	overlap netted from top end of thesis range	stated adjustment	assumption	no
+manifesto.qmd:470	$195,000	195000	disputed AR, week-three peak	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:470	$88,000	88000	disputed AR, week 12	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:470	$107,000	107000	disputed AR reduction from peak	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:471	$52,000	52000	disputed AR reduction vs week-one baseline	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:471	$140,000	140000	disputed AR, week-one baseline	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:472	$80,000–$150,000	80000	annual velocity value of recovered shelf positions (high 150000)	restates monday-morning-report docs/cinderhaven-case-study.md (research/cinderhaven-findings.md:82)	restatement	no
+manifesto.qmd:483	$25 million		company size, annual revenue	prose only	prose-only	yes
+manifesto.qmd:79	50 SKUs	50	SKU count	canon universe.skus_total	restatement	no
+manifesto.qmd:79	ten channels	10	channel count (6 retail + 3 distributors + DTC)	canon universe	restatement	no
+manifesto.qmd:8	$25 million		company size, annual revenue	prose only	prose-only	yes
+manifesto.qmd:94	$50K–$150K	50000	SKU decisions blind, annual cost low (high 150000)	practitioner benchmark	assumption	no
