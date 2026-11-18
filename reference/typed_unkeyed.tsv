@@ -12,7 +12,6 @@ exec-summary.qmd:23	$2.3 million	2.3	thesis range high, annual ($M)	own thesis: 
 exec-summary.qmd:3	$1.4M–$2.3M	1.4	thesis range, annual ($M; high 2.3)	own thesis: sum of cost table manifesto.qmd:33-40 net of ~$150K overlap (manifesto.qmd:45); CINDERHAVEN_CANONICAL.md:425 names the-ten-decisions as producer	restatement	yes
 exec-summary.qmd:33	50 SKUs	50	SKU count	canon universe.skus_total	restatement	no
 exec-summary.qmd:33	ten channels	10	channel count	canon universe	restatement	no
-exec-summary.qmd:43	15 cents	14.69	deduction dollars recovered per dollar deducted	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
 exec-summary.qmd:44	Eighty-five cents	85.31	deduction dollars not recovered per dollar deducted	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
 exec-summary.qmd:53	$200	200	Walmart SQEP admin fee per defect	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
 exec-summary.qmd:53	$1 per case	1	Walmart SQEP per-case charge	restates edi-preflight src/validate_856_walmart.py:14-16 Walmart SQEP schedule (research/cinderhaven-findings.md:42)	assumption	no
@@ -26,11 +25,6 @@ manifesto.qmd:125	$80K–$100K	80000	product data cost range, annual (high 10000
 manifesto.qmd:133	$93,000	93000	product-data chargeback cost, annual (281 of 2,873 retailer chargebacks)	restates product-data-health-audit (research/cinderhaven-findings.md:18; CINDERHAVEN_CANONICAL.md:399)	restatement	yes
 manifesto.qmd:134	24%	24	share of SKUs with GTIN failures (~24% corrupted check digits)	"restates product-data-health-audit / platform seed (CINDERHAVEN_CANONICAL.md:698 ""~24% corrupted"")"	restatement	no
 manifesto.qmd:158	$350K–$500K	350000	deductions unrecovered annual cost low (high 500000)	practitioner benchmark	assumption	no
-manifesto.qmd:167	~15%	14.69	deduction dollars recovered per all deduction dollars	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
-manifesto.qmd:169	~42%	41.80	win rate per disputed dollar	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	yes
-manifesto.qmd:169	~35%	35.5	share of deductions ever disputed	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
-manifesto.qmd:170	$877,620	877620.27	silent write-offs, undisputed deduction dollars (10,906 rows)	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	yes
-manifesto.qmd:170	3,357	3357	chargebacks all-time, 36 months	restates platform canon chargebacks (2,873 + 484)	restatement	yes
 manifesto.qmd:170	~65%	64.5	share of deduction rows never disputed	restates retailer-deduction-recovery (research/cinderhaven-findings.md:26; CINDERHAVEN_CANONICAL.md:400-404)	restatement	no
 manifesto.qmd:170	2,873	2873	retailer chargebacks all-time	canon chargebacks.retailer_count.all_time	restatement	no
 manifesto.qmd:171	484	484	distributor chargebacks all-time	canon chargebacks.distributor_count.all_time	restatement	no
