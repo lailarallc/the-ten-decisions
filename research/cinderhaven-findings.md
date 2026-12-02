@@ -72,8 +72,8 @@ All figures derive from the Cinderhaven synthetic dataset; no real client data i
 
 ## Decision 9: Launch Economics
 **Source repo:** `cost-of-saying-yes`
-**Dollar figure:** Year 1 net = -$36,320; peak cash trough Month 1 = -$156,352; working capital required $156,352
-**Finding:** "When Cinderhaven modeled their national mass retailer launch, the first-year economics showed a $156,352 peak cash requirement hitting in the very first month."
+**Dollar figure:** Year 1 net = -$1,584; peak cash trough Month 1 = -$91,979; working capital required $91,979
+**Finding:** "When Cinderhaven modeled their national mass retailer launch, the first-year economics showed a $91,979 peak cash requirement hitting in the very first month."
 **Before/After:** Before: launch decision made on gross margin and velocity projections without modeling the full cash flow waterfall (slotting, Net-30 terms, trade spend, OTIF reserve). After: full 12-month P&L and cash flow model showing peak trough and minimum working capital before saying yes to the buyer.
 
 ---
