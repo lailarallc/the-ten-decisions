@@ -189,7 +189,7 @@ and the ability to make the case for recovery.
 
 At $5M, a short-ship is a text message to your co-packer. At $25M, it's OTIF
 fines and canceled reorders — and a buyer making a permanent ranging decision at
-the next category review. Walmart charges 3% of COGS for every
+the next category review. Walmart charges 3% of wholesale for every
 non-compliant order. At $25M in retail revenue, a 99% unit fill rate sounds
 like excellence — until you learn that retailers score you on in-full delivery,
 not unit fill. That 1% gap costs $300K a year across forgone revenue, compliance
@@ -230,7 +230,7 @@ At $5M, your EDI coordinator knows every carrier and fixes errors by phone. At
 $25M, you're shipping 200+ loads a year and the errors are being fixed by your
 bank account instead. A brand shipping 200 loads per year with a 15% ASN error
 rate is putting roughly 30 loads' OTIF scores at risk — and Walmart's OTIF fine
-is 3% of COGS on every case scored late — with SQEP data-defect fees stacked on
+is 3% of wholesale on every case scored late, with SQEP data-defect fees stacked on
 top. A three-layer pre-flight check before each shipment catches the blocking
 errors in under 60 seconds.
 
@@ -240,7 +240,7 @@ errors in under 60 seconds.
 Under Walmart's SQEP schedule, a missing or late ASN bills $25 per PO; a <!-- label-ok: Walmart's published SQEP fee schedule, no Cinderhaven figure -->
 missing or invalid SSCC-18 draws a $200 administrative fee plus $1 per case;
 catch-weight data errors bill as PO-accuracy defects. The larger exposure is
-OTIF — 3% of COGS on every case a late ASN drags into a late score.
+OTIF: 3% of wholesale on every case a late ASN drags into a late score.
 Cinderhaven's ASN errors were being caught only at chargeback arrival — 30–60
 days post-shipment — with a narrow dispute window. A pre-flight validation layer catches blocking
 errors before the trailer gates at the DC.
@@ -381,7 +381,7 @@ building.
 When Cinderhaven ran the retail readiness scorecard before their Walmart pitch, a
 Red score on EDI capability revealed an 8-to-12-week remediation gap. They would
 have discovered this on the first failed delivery — not before signing the PO.
-3% of COGS per non-compliant order; GFSI failure = hard rejection at Whole Foods
+3% of wholesale per non-compliant order; GFSI failure = hard rejection at Whole Foods
 regardless of all other scores.
 :::
 
