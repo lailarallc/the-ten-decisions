@@ -20,30 +20,24 @@ problem.
 You've outgrown the spreadsheets and gut-checks that got you here. The decision
 infrastructure your business needs — the systems that would make ten operational
 choices visible, trackable, and defensible — doesn't exist yet. And the cost of
-that gap runs between **$1.4 million and $2.3 million a year.**
+that gap is measurable. At Cinderhaven, the fictional brand built from synthetic
+data that this piece uses, three of the ten decisions alone cost
+**$508K-$674K a year.**
 
 ---
 
-Here is what those ten gaps actually cost, at $25 million in annual revenue:
+Here is what the three decisions its data can price cost Cinderhaven in a year:
 
 ::: {.cost-table}
 
-| Decision | Annual cost of blindness |
-|---|---|
-| SKU decisions blind | $50K–$150K |
-| Product data not retail-ready | $80K–$100K |
-| Deductions unrecovered | $350K–$500K |
-| Fulfillment failures unquantified | $296K |
-| EDI creating chargebacks | $25K–$50K |
-| Channel profitability invisible | $50K–$100K |
-| Revenue going dark between systems | $350K–$500K |
-| Retailer launch unplanned | $200K–$750K |
-| Retailer costs unmodeled | Entire slotting investment at risk |
-| No weekly pulse | Compounds all above — caught 6–12 weeks late |
-| **Total across all ten decisions** | **$1.4M–$2.3M** |
+| Decision | Low end | High end |
+|---|---|---|
+| Product data not retail-ready | $93,000 | $93,000 |
+| Deductions unrecovered | $119,401 | $284,831 |
+| Fulfillment failures unquantified | $295,900 | $295,900 |
+| **Total, three of ten decisions costed** | **$508,301** | **$673,731** |
 
-: The top end nets ~$150K of overlap — deduction-side leakage appears in both
-"Deductions unrecovered" and "Revenue going dark between systems." {.cost-table-note}
+: The low end assumes Cinderhaven disputes every unrecovered deduction and wins 42 cents of each disputed dollar, its current rate; the high end assumes every unrecovered deduction was invalid. Short-ship deductions sit in both the deduction and fulfillment rows and are counted once, under fulfillment. The other seven decisions carry no annual cost the data measures. Full breakdown: lailarallc.com/the-ten-decisions#how-the-range-is-built {.cost-table-note}
 
 :::
 

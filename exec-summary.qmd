@@ -1,6 +1,6 @@
 ---
 title: "The Ten Decisions: Executive Summary"
-subtitle: "$1.4M–$2.3M a year in operational blind spots — a 3-minute brief for specialty food founders"
+subtitle: "$508K-$674K a year in three priced blind spots: a 3-minute brief for specialty food founders"
 date: "2026-01-01"
 date-format: "YYYY"
 ---
@@ -19,10 +19,10 @@ This is not a product problem or a people problem. It's a data structure problem
 
 You've outgrown the systems that were adequate at $5M and haven't yet built the
 decision infrastructure that a $25M specialty food brand requires. The cost of
-that gap — across ten structural decisions that growing brands routinely make
-without data — runs between **$1.4 million and $2.3 million a year.** Not
-projected. Not theoretical. The gap that exists in the current business, right
-now, because ten operational choices are being made blind.
+that gap is measurable. At Cinderhaven, a fictional $25M brand built from
+synthetic data, three of the ten decisions that growing brands routinely make
+without data cost **$508K-$674K a year.** The other seven carry costs its data
+does not price.
 
 ---
 
