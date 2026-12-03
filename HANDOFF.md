@@ -124,3 +124,9 @@ CLAUDE.md updated with docs/solutions/ discoverability entry. v1.0-ship-ready ta
 **Next:** Success metric — when a qualified prospect at a specialty food brand ($3M–$50M) reads and engages with the manifesto, log it against PLAN.md's remaining checkbox.
 
 ---
+
+---
+
+## 2026-12-02: Retired launch figures vendored
+
+**Did:** Re-vendored the platform canon (55 retired tokens). `research/cinderhaven-findings.md` Decision 9 now reads -$1,584 net and a -$91,979 trough, matching `manifesto.qmd`. The 2026-05-27 plan keeps its old figure as dated history, allowed in `.canonical-allowlist`. Drift gate clean.

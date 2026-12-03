@@ -1,4 +1,4 @@
-# The Ten Decisions — the operational blind spots costing growing specialty food brands $1.4M–$2.3M a year
+# The Ten Decisions — the operational blind spots in a growing specialty food brand, three of them costing $508K-$674K a year
 
 > *Ten Decisions You're Making Blind — and What the Frameworks Look Like*
 
@@ -31,12 +31,13 @@ This is the capstone of a consulting portfolio. Every other portfolio piece
 this piece ties them into a single practice thesis a prospect can grasp in one
 read.
 
-**The thesis:** a specialty food brand at $25M revenue is likely leaving
-$1.4M–$2.3M per year on the table across ten structural blind spots. Each
-component figure is traceable to a specific framework and methodology — for
-example, deductions unrecovered ($350K–$500K/yr) or fulfillment failures that
-vanish from the records when the legacy system overwrites the original PO
-quantity ($296K/yr).
+**The thesis:** a specialty food brand at $25M revenue makes ten structural
+decisions blind. At Cinderhaven, the fictional brand built from synthetic data,
+three of them cost $508K-$674K a year, each component traced to a canon key:
+product data ($93K/yr), deductions unrecovered ($119K-$285K/yr), and
+fulfillment failures that vanish from the records when the legacy system
+overwrites the original PO quantity ($296K/yr). Breakdown:
+https://lailarallc.com/the-ten-decisions#how-the-range-is-built
 
 The success metric is deliberately not a vanity metric: the piece exists to
 make a qualified executive reader recognize their own blind spots and start a
