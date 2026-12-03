@@ -1,0 +1,14 @@
+# Figures this repo prints as text whose value is a canon key (plan U22). scripts/render_canon_figures.py checks
+# them in CI and restates them with --write. Columns: see that script.
+file	key	scale	spec	text
+README.md	shortship.total_cost_annual.window_20230102_20260107	1000	.0f	quantity (${}K/yr)
+exec-summary.qmd	universe.skus_total.all_time	1	.0f	At {} SKUs across ten
+manifesto.qmd	universe.skus_total.all_time	1	.0f	At {} SKUs across ten
+manifesto.qmd	shortship.total_cost_annual.window_20230102_20260107	1	,.0f	unquantified | ${} |
+manifesto.qmd	shortship.total_cost_annual.window_20230102_20260107	1000	.0f	brand's ${}K a year
+manifesto.qmd	shortship.total_cost_annual.window_20230102_20260107	1000	r100	gap costs ${}K a year
+manifesto.qmd	shortship.total_cost_annual.window_20230102_20260107	1000	r100	~${}K/yr across four
+manifesto.qmd	chargebacks.retailer_count.all_time	1	,.0f	chargebacks ({} retailer
+manifesto.qmd	chargebacks.distributor_count.all_time	1	,.0f	+ {} distributor)
+manifesto.qmd	fulfillment.fill_rate_internal_pct.full_corpus	1	.0f	a {}% unit fill rate
+manifesto.qmd	lifecycle.retailer_cents_per_dollar.all_time	1	.0f	{}¢ per dollar invoiced
