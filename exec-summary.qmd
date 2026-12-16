@@ -40,8 +40,8 @@ for two years.
 How much of the revenue you've billed has been quietly taken back in deductions
 — short pays, advertising charges, compliance fees — and whether your team has a
 systematic process to dispute them in the 30–60 day window before they expire
-uncontested. Most brands at $25M recover about 15 cents of every dollar
-deducted. Eighty-five cents stays out.
+uncontested. Cinderhaven recovered about 15 cents of every dollar
+deducted. Eighty-five cents stayed out.
 
 Whether operational failures are being tracked. Short-shipped orders don't just
 lose revenue — the legacy system overwrites the original PO quantity with the
