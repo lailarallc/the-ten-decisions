@@ -64,7 +64,7 @@ All figures derive from the Cinderhaven synthetic dataset; no real client data i
 
 ## Decision 8: Retail Readiness
 **Source repo:** `retail-readiness-scorecard`, `scoring_engine/retailers/walmart.yaml` and `scoring_engine/score.py`
-**Dollar figure:** 3% of COGS per non-compliant PO (Walmart OTIF penalty); 8–12 weeks remediation time for a Red EDI dimension; GFSI certification failure = hard rejection at Whole Foods (complete launch block regardless of all other scores)
+**Dollar figure:** 3% of wholesale per non-compliant PO (Walmart OTIF penalty); 8–12 weeks remediation time for a Red EDI dimension; GFSI certification failure = hard rejection at Whole Foods (complete launch block regardless of all other scores)
 **Finding:** "When Cinderhaven ran the retail readiness scorecard before their Walmart pitch, a Red score on EDI capability revealed an 8-to-12-week gap they would have discovered on their first failed delivery — not before signing the PO."
 **Before/After:** Before: readiness assessed informally by the sales team; EDI, FSMA 204, and GDSN gaps discovered reactively after buyer commitment. After: structured 8-dimension assessment (Product Data, Syndication, EDI, Fulfillment, Financial, Production, Compliance, Team) with gate questions that surface hard launch blockers before the retailer conversation.
 
