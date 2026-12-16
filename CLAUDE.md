@@ -17,11 +17,11 @@ and know exactly where to start?
 
 ## Stack and tools
 
-- Primary language: TBD — to be determined during /clarify → /ce:brainstorm → /plan-eng-review
-- Key packages/libraries: TBD
-- Entry point: TBD
-- Hosting: Netlify or GitHub Pages (TBD)
-- Note: Stack must be confirmed before any code is written. See DECISIONS.md.
+- Primary language: Quarto markdown (`.qmd`) prose; no application code
+- Key packages/libraries: Quarto, pagedjs-cli (Chromium PDF engine), `lailara.scss` theme with bundled fonts in `fonts/`
+- Entry point: `quarto render` (renders `manifesto.qmd` and `exec-summary.qmd` to `dist/`, which is gitignored)
+- Hosting: this repo has no deploy workflow; the public page is lailarallc.com/the-ten-decisions (built in the website repo)
+- CI: `.github/workflows/canonical-drift.yml` runs `scripts/engagement_guard.py` and `scripts/check_canonical_drift.py` (vendored canon in `reference/`)
 
 ## Project files
 
