@@ -192,7 +192,7 @@ fines and canceled reorders — and a buyer making a permanent ranging decision 
 the next category review. Walmart charges 3% of wholesale for every
 non-compliant order. At $25M in retail revenue, a 99% unit fill rate sounds
 like excellence — until you learn that retailers score you on in-full delivery,
-not unit fill. That 1% gap costs $300K a year across forgone revenue, compliance
+not unit fill. That 1% gap costs $296K a year across forgone revenue, compliance
 fines, chargebacks, and deductions. And it runs silently in the background while
 the product team is focused on the next launch.
 
@@ -201,7 +201,7 @@ the product team is focused on the next launch.
 
 99.2% fill rate at the brand's dock. 84.5% of national mass retailer shipments on time and complete.
 $888K in total fulfillment shortfall costs over 36 months —
-~$300K/yr across four dimensions. Every dollar traces to a
+$296K/yr across four dimensions. Every dollar traces to a
 platform event. The legacy system had overwritten original
 orders with shipped quantities, making the cost of the gap
 invisible until it was modeled from causal fulfillment data.
