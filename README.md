@@ -58,8 +58,8 @@ quarto render manifesto.qmd
 quarto render exec-summary.qmd
 ```
 
-Pre-rendered PDFs are checked in under `dist/`
-(`the-ten-decisions-manifesto.pdf`, `the-ten-decisions-exec-summary.pdf`).
+`quarto render` writes `dist/manifesto.pdf` and `dist/exec-summary.pdf`.
+`dist/` and `*.pdf` are gitignored, so rendered PDFs are not in the repo.
 
 ## Tech stack
 
@@ -78,7 +78,7 @@ _quarto.yml         Render config (PDF via pagedjs-cli)
 lailara.scss        Design-system theme
 fonts/              Bundled web fonts
 research/           Source findings and phrasing notes behind the figures
-dist/               Rendered PDFs
+dist/               Rendered PDFs (gitignored)
 ```
 
 ## License
