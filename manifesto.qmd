@@ -394,8 +394,8 @@ invoice.
 ## "Do we actually know what saying yes to this retailer will cost us in Year 1?"
 
 The buyer gives you the first order. The gross margin looks right. The velocity
-projections look right. Then the slotting fee hits. Then the net-60 payment
-terms hit — meaning you funded the first two months of inventory before seeing
+projections look right. Then the slotting fee hits. Then the Net-30 payment
+terms hit — meaning you funded the first month of inventory before seeing
 any cash. Then the first OTIF fine arrives because the new DC had different label
 requirements than anything you've shipped before.
 

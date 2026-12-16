@@ -89,8 +89,8 @@ remediation before you can ship a compliant order. A GFSI certification gap at
 Whole Foods isn't a two-week fix. It's a complete launch block.
 
 Whether you know what saying yes to that retailer actually costs you in Year 1.
-Slotting fees front-load before you ship a single case. Net-60 payment terms mean
-you've funded two months of inventory before seeing any cash. Trade spend and OTIF
+Slotting fees front-load before you ship a single case. Net-30 payment terms mean
+you've funded the first month of inventory before seeing any cash. Trade spend and OTIF
 compliance reserves are committed upfront. The 12-month P&L and cash flow model
 shows you the path before you commit to it.
 
