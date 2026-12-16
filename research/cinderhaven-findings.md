@@ -33,7 +33,7 @@ All figures derive from the Cinderhaven synthetic dataset; no real client data i
 ## Decision 4: Fulfillment Reliability
 **Source repo:** `short-ship-cost`, `web/public/data/validation.json`
 **Dollar figure:** $888K in total fulfillment shortfall costs over 36 months at 99.2% retailer / 99.5% distributor fill — $523,326 in forgone revenue, $158,068 in compliance fines, $118,814 in chargebacks, $87,490 in deductions; ~$296K/yr across four dimensions
-**Finding:** "99% unit fill still costs $300K/yr — the gap between unit fill and in-full is where the money hides. Cinderhaven's internal fill rate looks like excellence; retailers score them at 85%."
+**Finding:** "99% unit fill still costs $296K/yr — the gap between unit fill and in-full is where the money hides. Cinderhaven's internal fill rate looks like excellence; retailers score them at 85%."
 **Before/After:** Before: no visibility into cost of shorts because the legacy system overwrote original orders with shipped quantities. After: 99.2% retailer fill rate costs ~$296K/yr — every dollar traces to a platform event or a published fine schedule. Internal fill 99.2%; 88.2% of shipments on time and complete across retailers; the 14.8-pt gap is specific to the national mass retailer (99.2 vs. 84.5, computed on unrounded rates); $57K/yr exposure ($23,697 national mass retailer chargebacks + $33,500 velocity damage).
 
 ---
@@ -58,7 +58,7 @@ All figures derive from the Cinderhaven synthetic dataset; no real client data i
 **Source repo:** `contract-to-cash`
 **Dollar figure:** 87¢ per dollar invoiced reaches cash; B2B leakage 12.8%; time-to-cash 24–28 days (combined leakage dollar figure pending fresh pull from contract-to-cash — pipeline lumps recoverable layers into one unclassified bucket)
 **Finding:** "Cinderhaven was losing ~13 cents on every dollar invoiced between invoice generation and cash receipt."
-**Before/After:** Before: leakage measured only as the difference between gross revenue and bank deposits, with no attribution to deductions, timing, or process gaps. After: full invoice-to-cash waterfall mapped by leakage type, enabling targeted intervention at the highest-value gaps.
+**Before/After:** Before: leakage measured only as the difference between gross revenue and bank deposits, with no attribution to deductions, timing, or process gaps. After: full Contract-to-Cash waterfall mapped by leakage type, enabling targeted intervention at the highest-value gaps.
 
 ---
 
