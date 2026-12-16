@@ -130,3 +130,23 @@ CLAUDE.md updated with docs/solutions/ discoverability entry. v1.0-ship-ready ta
 ## 2026-12-02: Retired launch figures vendored
 
 **Did:** Re-vendored the platform canon (55 retired tokens). `research/cinderhaven-findings.md` Decision 9 now reads -$1,584 net and a -$91,979 trough, matching `manifesto.qmd`. The 2026-05-27 plan keeps its old figure as dated history, allowed in `.canonical-allowlist`. Drift gate clean.
+
+---
+
+## 2026-12-16 — /improve pass (batch, no owner interview)
+
+**Branch:** `claude/improve-2026-12-16` (local commits only, not pushed)
+**Worktree:** `C:/Users/mssha/projects/published/the-ten-decisions-improve-2026-12-16`
+
+**Did:** Fixed the open 2026-09-23 audit items. OTIF fine is 3% of wholesale in the exec summary and research note. Net-30 launch terms in the manifesto body and the exec summary. The $54K channel gap is per $1M of revenue. The 15-cent recovery is attributed to Cinderhaven. $296K/yr throughout Decision 4. "invoice-to-cash" wording replaced. `_quarto.yml` now renders only the two documents. README no longer says PDFs are tracked. CLAUDE.md stack filled in. ce-code-review (report-only) found 2 research-note leftovers; fixed.
+
+**State:** Drift gate clean, engagement guard passes, `quarto render` writes `dist/manifesto.pdf` and `dist/exec-summary.pdf`. gitleaks: no leaks in history or tree.
+
+**Needs you:**
+1. `scripts/engagement_guard.py` is an older copy: it treats any `demo: true` line as demo mode. The fixed source in engagement-template (branch `claude/improve-2026-12-16`) only does that for a single top-level `demo: true` in a single-document file. Re-copy it from engagement-template. Not patched here.
+2. The drift gate does not retire `$300K` (short-ship) or `net-60`, so a regression of either would pass CI. Add them as retired tokens at the canon source (`reference/` is vendored; not edited here).
+3. Publishing: the copy fixes on this branch (OTIF 3% of wholesale, Net-30, $54K per $1M of revenue, 15-cent recovery attributed to Cinderhaven, $296K/yr) reach readers only after the PDFs are re-rendered and the website page is updated. That is a publish step; your call.
+4. Exec summary: "Most brands at $25M recover about 15 cents" now reads "Cinderhaven recovered about 15 cents". This drops the $25M anchor (DECISIONS 2026-05-27) to remove an unsourced claim about all brands. Check the wording.
+5. Manifesto Decision 10: "Cash tightens for two months before someone models the shortfall" may be left over from the old net-60 wording. It is generic copy, so it was left alone.
+
+**Next:** Review the branch and merge. Then re-render the PDFs and carry the copy fixes to the website page (item 3).

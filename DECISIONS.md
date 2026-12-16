@@ -193,4 +193,29 @@ during /ce:brainstorm]
 
 ## Reversed / Superseded
 
-[Nothing reversed yet — project just initialized]
+### 2026-12-16 — Lead figure $1.4M–$3.1M superseded by $508K–$674K
+- **Why:** Commit 85bd3dc (2026-12-01) replaced the thesis range with $508K-$674K a year, three of ten decisions costed from canon keys. The 2026-05-27 "Lead with the aggregate cost number" entry above is kept as history; the live figure is the canon range.
+
+---
+
+## 2026-12-16 — /improve batch decisions (for owner review)
+
+### 2026-12-16 — Body copy follows the launch model: Net-30, first month funded
+- **Why:** The Decision 9 callout, the research note and the cost-of-saying-yes model use Net-30 with the cash trough in Month 1. The body copy said net-60 and two months. Artifact-fed copy wins.
+- **Scope:** manifesto.qmd Decision 9 body, exec-summary.qmd Year 1 paragraph.
+
+### 2026-12-16 — Cinderhaven rates are attributed to Cinderhaven
+- **Why:** "Most brands at $25M recover about 15 cents" had no source; 14.6% is Cinderhaven's canon figure. Safe default taken: attribute it, and log the dropped $25M anchor for owner review.
+- **Scope:** exec-summary.qmd deductions paragraph.
+
+### 2026-12-16 — $54K is per $1M of revenue, not a return on investment
+- **Why:** The research note says "per revenue dollar, not a return on capital". Figure unchanged; framing fixed.
+- **Scope:** manifesto.qmd Decision 6 callout.
+
+### 2026-12-16 — `quarto render` renders the two documents only
+- **Why:** With no render list, Quarto also rendered PLAN, HANDOFF, DECISIONS, research and docs markdown into dist/. Explicit `project.render` keeps dist/ to the two deliverables. Output names stay `manifesto.pdf` / `exec-summary.pdf`; README now says so.
+- **Scope:** _quarto.yml, README.md.
+
+### 2026-12-16 — Vendored and copied files left untouched
+- **Why:** `scripts/engagement_guard.py` (source: engagement-template) and `reference/` (canon) are edited only at their source. Stale guard and missing retired tokens are logged under Needs you in HANDOFF.md.
+- **Scope:** scripts/engagement_guard.py, reference/.

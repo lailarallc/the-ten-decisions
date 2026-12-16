@@ -5,6 +5,37 @@ session. For session-by-session state, see HANDOFF.md.
 
 ---
 
+## Improvement arc — 2026-12-16
+
+**Goal:** Improvement pass: make the manifesto and exec summary agree with the vendored canon, the research note and each other; make `quarto render` produce only the two documents; bring README and CLAUDE.md up to date.
+
+**Why this arc, why now:** Scheduled /improve batch, 2026-12-16. Owner concerns (no interview): the open items from the 2026-09-23 audit. Audit found: net-60 vs Net-30 still contradicting; $54K framed as a return on investment; exec summary generalizing Cinderhaven's 15-cent recovery to "most brands"; the 2026-09-30 OTIF rule (3% of wholesale) applied to the manifesto only; $300K vs $296K/yr in one document; README claiming PDFs are tracked; no render list; CLAUDE.md stack still TBD.
+
+**Tasks:**
+- [x] Exec summary + research: OTIF fine 3% of wholesale
+- [x] Net-30 launch terms in manifesto body and exec summary
+- [x] Channel callout: $54K per $1M of revenue, not a return on investment
+- [x] Exec summary: 15-cent recovery attributed to Cinderhaven
+- [x] Manifesto Decision 4: $296K/yr in body and callout
+- [x] Decision 7 link: drop "invoice-to-cash"
+- [x] `_quarto.yml` render list; README dist/ wording
+- [x] CLAUDE.md stack section
+- [x] Code review (ce-code-review, report-only) and its research-note fixes
+
+**Out of scope:**
+- Re-rendering and publishing the PDFs / website page (owner publish step)
+- Re-copying `scripts/engagement_guard.py` (source is engagement-template)
+- Adding `$300K` / `net-60` retired tokens (canon source, not this repo)
+- Empty template dirs `src/` and `tests/` (harmless; removal is a structure call)
+- Historical plan/brainstorm docs naming `the-ten-decisions-*.pdf`
+
+**Definition of done:**
+- `grep -n -i 'net-60\|of COGS\|\$300K\|incremental investment\|invoice-to-cash' manifesto.qmd exec-summary.qmd research/cinderhaven-findings.md` returns nothing
+- `quarto render` with no arguments writes exactly `dist/manifesto.pdf` and `dist/exec-summary.pdf`
+- `python scripts/engagement_guard.py` and `python scripts/check_canonical_drift.py` pass
+
+---
+
 ## Goal — 2026-05-27 (/clarify confirmed)
 
 Produce two Quarto documents — a ~4,000-word PDF manifesto and a 1,000-word
@@ -255,3 +286,10 @@ check again.
 - **Top concerns:** Launch-terms contradiction ships in both documents: manifesto body (line ~403) and exec summary (line ~92) still say "net-60 ... funded two months of inventory" while the manifesto callout, research notes, and the cost-of-saying-yes model use Net-30 (the 2026-07-31 fix only updated the callout). Manifesto Channel callout frames the $54K gap as return "on the same $1M incremental investment", which research/cinderhaven-findings.md explicitly says is per revenue dollar, not a return on capital; exec summary generalizes Cinderhaven's ~15% recovery rate to "most brands at $25M" and calls the $1.4M–$2.3M range "not projected, not theoretical". README says rendered PDFs are checked into dist/ as the-ten-decisions-*.pdf, but dist/ and *.pdf are gitignored and never tracked, and _quarto.yml has no render list, so `quarto render` also writes PLAN/DECISIONS/HANDOFF/research/docs PDFs into dist/. HANDOFF.md stops at 2026-05-28 (July audit fixes, Aug canonical vendoring, Sept guard commits unlogged) and CLAUDE.md stack is still "TBD". Nice-to-have: $1.35M deductions vs canonical $1.34M (1,116,468 + 226,866); ~15% recovery vs canonical 14.2%; $298K vs $300K/yr used interchangeably; CTA still says "invoice-to-cash"; unused src/ and tests/ template dirs. Canonical drift gate and engagement guard both pass. Manual security/code/figure pass replaced automated /security-review, /ce:review, data-science-reviewer (not available).
 - **Action taken:** Audit only — no fixes this session
 - **Next review:** 2026-12-22
+
+### 2026-12-16 — Improvement pass
+- **Trigger:** scheduled review (/improve batch 2026-12-16)
+- **What was reviewed:** both documents, research note, canon, config, README, workflow files, git history (gitleaks), CI gate; ce-code-review report-only
+- **What was fixed:** OTIF 3% of wholesale in exec summary + research; Net-30 launch terms; $54K channel framing; 15-cent recovery attributed to Cinderhaven; $296K/yr in Decision 4; "invoice-to-cash" wording (manifesto + research); render list in `_quarto.yml`; README dist/ claim; CLAUDE.md stack
+- **Deferred:** engagement guard re-copy, retired tokens for `$300K` / `net-60`, PDF/website publish, `src/` and `tests/` template dirs (see HANDOFF Needs you)
+- **Next review:** 2027-01-13
