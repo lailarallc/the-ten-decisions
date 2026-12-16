@@ -338,7 +338,7 @@ full Contract-to-Cash waterfall mapped by leakage type, enabling intervention at
 the highest-value gaps.
 :::
 
-→ **Contract-to-Cash:** invoice-to-cash waterfall model that attributes every
+→ **Contract-to-Cash:** leakage waterfall model that attributes every
 dollar of leakage between the purchase order and the bank deposit — by deduction
 type, retailer, and timing gap.
 
