@@ -150,3 +150,15 @@ CLAUDE.md updated with docs/solutions/ discoverability entry. v1.0-ship-ready ta
 5. Manifesto Decision 10: "Cash tightens for two months before someone models the shortfall" may be left over from the old net-60 wording. It is generic copy, so it was left alone.
 
 **Next:** Review the branch and merge. Then re-render the PDFs and carry the copy fixes to the website page (item 3).
+
+## 2026-12-18 11:29
+
+**What changed:** Copy fixes merged: 3% of wholesale, Net-30, $296K a year, $54,000 per $1M of revenue, 15-cent recovery attributed to Cinderhaven.
+
+**Why:** Owner approved the wording 2026-12-18 (NEEDS-YOU #130).
+
+**State:** Text only. Nothing deploys. PDFs are not re-rendered.
+
+**Next:** Re-render the PDFs before sending either document out again.
+
+---
