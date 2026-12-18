@@ -78,3 +78,17 @@ form in the Edit call. Worked every time.
 **Status:** Resolved (grep-first pattern)
 
 **Tags:** edit-tool, string-not-found, line-wrapping, grep-first, review-workflow
+
+---
+
+### 2026-12-16 — `sed -i` converted README.md to LF in the working tree
+
+**Attempted:** A one-line `sed -i` edit on README.md during the /improve pass.
+
+**Why it didn't work:** GNU sed on Windows rewrote the file with LF endings. The commit content was unaffected (`.gitattributes` `text=auto` normalizes to LF in the index), but the working copy no longer matched the CRLF checkout.
+
+**What we tried instead:** Restored the committed file with `git checkout -- README.md` (CRLF again) and used the Edit tool or byte-level Python for later edits.
+
+**Status:** Resolved
+
+**Tags:** line-endings, crlf, sed, windows

@@ -40,8 +40,8 @@ for two years.
 How much of the revenue you've billed has been quietly taken back in deductions
 — short pays, advertising charges, compliance fees — and whether your team has a
 systematic process to dispute them in the 30–60 day window before they expire
-uncontested. Most brands at $25M recover about 15 cents of every dollar
-deducted. Eighty-five cents stays out.
+uncontested. Cinderhaven recovered about 15 cents of every dollar
+deducted. Eighty-five cents stayed out.
 
 Whether operational failures are being tracked. Short-shipped orders don't just
 lose revenue — the legacy system overwrites the original PO quantity with the
@@ -51,7 +51,7 @@ the revenue, the fill rate history, and the ability to make the case for recover
 And whether your EDI is catching errors before shipment or paying for them in
 chargebacks 30 days after the truck left the dock. A missing SSCC-18 barcode
 draws a $200 fee plus $1 per case under Walmart's SQEP; a late ASN bills $25
-per PO and puts 3%-of-COGS OTIF fines in play. A pre-flight check catches both
+per PO and puts 3%-of-wholesale OTIF fines in play. A pre-flight check catches both
 in under 60 seconds.
 
 Most brands at $25M are making all five without adequate data. Not neglected.
@@ -89,8 +89,8 @@ remediation before you can ship a compliant order. A GFSI certification gap at
 Whole Foods isn't a two-week fix. It's a complete launch block.
 
 Whether you know what saying yes to that retailer actually costs you in Year 1.
-Slotting fees front-load before you ship a single case. Net-60 payment terms mean
-you've funded two months of inventory before seeing any cash. Trade spend and OTIF
+Slotting fees front-load before you ship a single case. Net-30 payment terms mean
+you've funded the first month of inventory before seeing any cash. Trade spend and OTIF
 compliance reserves are committed upfront. The 12-month P&L and cash flow model
 shows you the path before you commit to it.
 

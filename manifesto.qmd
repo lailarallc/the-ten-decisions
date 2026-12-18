@@ -192,7 +192,7 @@ fines and canceled reorders — and a buyer making a permanent ranging decision 
 the next category review. Walmart charges 3% of wholesale for every
 non-compliant order. At $25M in retail revenue, a 99% unit fill rate sounds
 like excellence — until you learn that retailers score you on in-full delivery,
-not unit fill. That 1% gap costs $300K a year across forgone revenue, compliance
+not unit fill. That 1% gap costs $296K a year across forgone revenue, compliance
 fines, chargebacks, and deductions. And it runs silently in the background while
 the product team is focused on the next launch.
 
@@ -201,7 +201,7 @@ the product team is focused on the next launch.
 
 99.2% fill rate at the brand's dock. 84.5% of national mass retailer shipments on time and complete.
 $888K in total fulfillment shortfall costs over 36 months —
-~$300K/yr across four dimensions. Every dollar traces to a
+$296K/yr across four dimensions. Every dollar traces to a
 platform event. The legacy system had overwritten original
 orders with shipped quantities, making the cost of the gap
 invisible until it was modeled from causal fulfillment data.
@@ -293,8 +293,8 @@ invest next.
 82.65%) and worst (Costco, 79.64%). Retail channels produced a 51.0% contribution margin after COGS
 and trade deductions. Distribution came in at 45.6% — a 5.4-point
 gap. The conventional assumption that distribution is the cheaper
-route did not survive the cost accounting. On the same $1M incremental investment, retail channels
-returned $54,000 more per million deployed than distribution — invisible without a per-channel
+route did not survive the cost accounting. Per $1M of revenue routed through each, retail channels
+kept $54,000 more contribution than distribution — invisible without a per-channel
 contribution model.
 :::
 
@@ -338,7 +338,7 @@ full Contract-to-Cash waterfall mapped by leakage type, enabling intervention at
 the highest-value gaps.
 :::
 
-→ **Contract-to-Cash:** invoice-to-cash waterfall model that attributes every
+→ **Contract-to-Cash:** leakage waterfall model that attributes every
 dollar of leakage between the purchase order and the bank deposit — by deduction
 type, retailer, and timing gap.
 
@@ -394,8 +394,8 @@ invoice.
 ## "Do we actually know what saying yes to this retailer will cost us in Year 1?"
 
 The buyer gives you the first order. The gross margin looks right. The velocity
-projections look right. Then the slotting fee hits. Then the net-60 payment
-terms hit — meaning you funded the first two months of inventory before seeing
+projections look right. Then the slotting fee hits. Then the Net-30 payment
+terms hit — meaning you funded the first month of inventory before seeing
 any cash. Then the first OTIF fine arrives because the new DC had different label
 requirements than anything you've shipped before.
 
