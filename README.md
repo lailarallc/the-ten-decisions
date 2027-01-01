@@ -2,6 +2,10 @@
 
 > *Ten Decisions You're Making Blind — and What the Frameworks Look Like*
 
+**Archived January 2027.** This repo is kept for reference and is no longer
+updated. The current version is the page at
+https://lailarallc.com/the-ten-decisions.
+
 The flagship positioning piece for a specialty food consulting practice: a
 long-form manifesto and a companion executive summary, written for founders and
 CEOs of brands in the $3M–$50M revenue range, rendered to print-quality PDF
