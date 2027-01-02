@@ -1,3 +1,5 @@
+Archived January 2027. The figures here come from the earlier Cinderhaven data and are no longer updated. The current figures are on lailarallc.com.
+
 # The Ten Decisions — the operational blind spots in a growing specialty food brand, three of them costing $508K-$674K a year
 
 > *Ten Decisions You're Making Blind — and What the Frameworks Look Like*
